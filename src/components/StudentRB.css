@@ -1,0 +1,55 @@
+.student-form {
+    width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    border: 5px solid #a81f07;
+    border-radius: 8px;
+    background-color: #e4f8ad;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+.form-title {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #a81f07;
+}
+
+.student-form label {
+    display: block;
+    margin-top: 20px;
+    font-weight: bolder;
+}
+
+.student-form input[type="text"],
+.student-form input[type="email"],
+.student-form input[type="tel"],
+.student-form select {
+    width: 100%;
+    padding: 5px;
+    margin-top: 5px;
+    border: 1px solid #000000;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+.student-form input[type="radio"] {
+    margin-left: 10px;
+    margin-right: 5px;
+}
+
+.student-form input[type="submit"] {
+    margin-top: 20px;
+    width: 100%;
+    padding: 10px;
+    background-color: #6409b9fb;
+    border: none;
+    color: rgb(209, 168, 168);
+    font-size: 20px;
+    font-weight: bolder;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.student-form input[type="submit"]:hover {
+    background-color: #e00416;
+}
